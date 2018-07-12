@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 `elm-geometry` is functionally similar to other vector/geometry packages, but
 works differently in a few subtle but meaningful ways. In general,
@@ -6,7 +6,7 @@ works differently in a few subtle but meaningful ways. In general,
 distinct types are used for points, vectors and directions which many other
 packages treat as a single generic vector type.
 
-# Directions
+## Directions
 
 `elm-geometry` uses the concept of a 'direction' where other packages typically
 use vectors with unit length. Having separate types helps to keep track of
@@ -42,7 +42,7 @@ This would return a `Maybe Direction3d`, with `Nothing` corresponding to the
 case where the eye point and point to look at are coincident (in which case the
 view direction is not well-defined and some special-case logic is needed).
 
-# Coordinates and components
+## Coordinates and components
 
 Explicitly working with individual X/Y/Z point coordinates and vector components
 is easy to do in `elm-geometry` when necessary:
