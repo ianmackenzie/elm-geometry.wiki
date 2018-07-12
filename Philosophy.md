@@ -54,10 +54,11 @@ forwardSpeed =
 height =
     Point3d.zCoordinate position
 
-( x, y, z ) =
-    Point3d.coordinates point3d
-
 point2d =
+    let
+        ( x, y, z ) =
+            Point3d.coordinates point3d
+    in
     Point2d.fromCoordinates ( x, z )
 ```
 
