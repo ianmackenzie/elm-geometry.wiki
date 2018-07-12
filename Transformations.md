@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 Many `elm-geometry` functions deal with different kinds of transformations --
 translations, rotations, scalings, mirrors, and projections. Unlike most other
@@ -70,7 +70,7 @@ applying the same transformation on its components. For example, rotating a
 `Frame3d` is equivalent to rotating its origin point and basis directions and
 then constructing a new frame from the rotated values.
 
-# Scaling
+## Scaling
 
 Scaling works the same way in both 2D and 3D. Various modules include
 `scaleAbout` functions which all accept the same arguments in the same order: a
@@ -96,7 +96,7 @@ LineSegment2d.scaleAbout point 2.0 lineSegment
 The point to scale about remains fixed, and all other points expand away from it
 or contract towards it depending on the given scale.
 
-# Translation
+## Translation
 
 Translation also works the same way in both 2D and 3D - `translateBy` functions
 all take a single vector argument specifying the displacement to translate by,
@@ -115,8 +115,8 @@ Axis2d.translateBy displacement axis
 -->     Direction2d.x
 ```
 
-# Rotation
+## Rotation
 
-# Mirroring
+## Mirroring
 
-# Projection
+## Projection
