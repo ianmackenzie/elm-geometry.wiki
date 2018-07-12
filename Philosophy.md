@@ -53,6 +53,12 @@ forwardSpeed =
 
 height =
     Point3d.zCoordinate position
+
+( x, y, z ) =
+    Point3d.coordinates point3d
+
+point2d =
+    Point2d.fromCoordinates ( x, z )
 ```
 
 In many cases, however, it is equally easy and often advantageous to consider
@@ -66,6 +72,9 @@ forwardSpeed =
 
 height =
     Point3d.signedDistanceFrom groundPlane position
+
+point2d =
+    Point3d.projectInto sketchPlane point3d
 ```
 
 where (perhaps in a `Constants.elm` file or similar) you would define
@@ -76,6 +85,9 @@ forwardDirection =
 
 groundPlane =
     Plane3d.xy
+
+sketchPlane =
+    SketchPlane3d.xz
 ```
 
 This approach is less coupled to the particular coordinate system being used and
