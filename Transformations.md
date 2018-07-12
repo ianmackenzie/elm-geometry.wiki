@@ -1,6 +1,6 @@
 ## Introduction
 
-Many `elm-geometry` functions deal with different kinds of transformations --
+Many `elm-geometry` functions deal with different kinds of transformations -
 translations, rotations, scalings, mirrors, and projections. Unlike most other
 geometric libraries, however, `elm-geometry` does not use matrices to define
 transformations (in fact, matrices are not used anywhere). Instead of having
