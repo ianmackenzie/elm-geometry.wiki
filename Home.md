@@ -1,1 +1,1 @@
-Welcome to the `opensolid/geometry` wiki!
+Welcome to the `elm-geometry` wiki!
